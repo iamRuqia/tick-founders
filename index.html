@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TICK Group Founders</title>
+<meta name="description" content="Meet the founders of TICK Group, Ruqia Enayat and Parsa Esmaeili. Each has a 3D portfolio you can drive through.">
+<meta property="og:title" content="TICK Group Founders">
+<meta property="og:description" content="Meet Ruqia Enayat and Parsa Esmaeili, the founders of TICK Group.">
+<meta name="theme-color" content="#0f1a14">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Unbounded:wght@800&family=Figtree:wght@400;600;700&display=swap">
+<style>
+/* Layout: a TICK header over two full-height founder panels, side by side on desktop and stacked on phones. */
+:root{
+  --ink:#0f1a14; --paper:#f4f1ea; --green:#16b35e;
+  --pink:#ff6fa8; --blush:#ffe3ef; --plum:#3d2346;
+  --navy:#07102a; --cyan:#4fe3ff; --ice:#e6f1ff;
+  --f-body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:var(--ink);color:var(--paper);font-family:var(--f-body);-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;min-height:100vh}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--green);outline-offset:4px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:calc(18px + env(safe-area-inset-top,0px)) max(20px,env(safe-area-inset-right,0px)) 18px max(20px,env(safe-area-inset-left,0px))}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;letter-spacing:.02em}
+.brand svg{width:46px;height:auto}
+.brand span{font-size:15px}
+header p{margin:0;font-size:14px;color:rgba(244,241,234,.65)}
+main{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:0;min-height:0}
+.panel{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;gap:16px;text-decoration:none;min-height:560px;
+  padding:40px max(28px,env(safe-area-inset-left,0px)) calc(40px + env(safe-area-inset-bottom,0px)) max(28px,env(safe-area-inset-right,0px));isolation:isolate}
+.panel .art{position:absolute;inset:0;z-index:-1;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.panel:hover .art{transform:scale(1.04)}
+.ruqia{background:linear-gradient(160deg,#ffd6ea,#e3d4ff 60%,#cfe6ff);color:var(--plum)}
+.parsa{background:radial-gradient(ellipse at 70% 20%,#14306e,#07102a 70%);color:var(--ice)}
+.role{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+.ruqia .role{color:#c2306b}
+.parsa .role{color:var(--cyan)}
+.panel h2{margin:0;line-height:.88;letter-spacing:-.04em;font-size:clamp(54px,8vw,112px);text-wrap:balance}
+.ruqia h2{font-family:"Bricolage Grotesque","Trebuchet MS",sans-serif;font-weight:800}
+.ruqia h2 .last{display:block;color:#fff;text-shadow:0 6px 0 var(--pink),0 12px 0 #b69cff}
+.parsa h2{font-family:"Unbounded","Arial Black",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(40px,6.2vw,88px)}
+.parsa h2 .last{display:block;color:#fff;text-shadow:0 0 8px #9cefff,0 0 26px var(--cyan),0 0 48px #2f7bff}
+.panel p{margin:0;font-size:16px;line-height:1.55;max-width:40ch}
+.ruqia p{color:#6e4a74}
+.parsa p{color:#a9c2e6}
+.go{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;height:52px;padding:0 24px;border-radius:999px;font-weight:800;font-size:15.5px;margin-top:6px}
+.ruqia .go{background:var(--pink);color:#fff;box-shadow:0 5px 0 #c2306b}
+.parsa .go{background:#2f7bff;color:#fff;border-radius:14px;box-shadow:0 0 26px rgba(47,123,255,.65)}
+.panel:hover .go{transform:translateY(-2px)}
+footer{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;padding:16px max(20px,env(safe-area-inset-right,0px)) calc(16px + env(safe-area-inset-bottom,0px)) max(20px,env(safe-area-inset-left,0px));font-size:13px;color:rgba(244,241,234,.6)}
+footer a{color:var(--paper);font-weight:600}
+@media (max-width:760px){
+  main{grid-template-columns:1fr}
+  .panel{min-height:440px}
+  header p{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="https://tick.company">
+    <svg viewBox="140 360 800 360" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="70"><path d="M190 593H345M590 400 685 593H888" stroke="#f4f1ea"/><path d="M345 593 440 685 590 405" stroke="#16b35e"/></g></svg>
+    <span>TICK GROUP · FOUNDERS</span>
+  </a>
+  <p>Two founders, two worlds. Pick one and start driving.</p>
+</header>
+
+<main>
+  <a class="panel ruqia" href="ruqia-enayat/">
+    <svg class="art" viewBox="0 0 600 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="#fff" opacity=".85"><circle cx="110" cy="120" r="46"/><circle cx="160" cy="110" r="58"/><circle cx="215" cy="128" r="40"/><circle cx="430" cy="210" r="36"/><circle cx="472" cy="196" r="48"/><circle cx="516" cy="214" r="32"/></g>
+      <g fill="none" stroke-width="16" opacity=".55"><path d="M40 520a260 260 0 0 1 520 0" stroke="#ff9aa8"/><path d="M60 520a240 240 0 0 1 480 0" stroke="#ffc48a"/><path d="M80 520a220 220 0 0 1 440 0" stroke="#fff09a"/><path d="M100 520a200 200 0 0 1 400 0" stroke="#a8f0c6"/><path d="M120 520a180 180 0 0 1 360 0" stroke="#9ad2ff"/></g>
+      <g><rect x="466" y="300" width="8" height="120" rx="4" fill="#fff"/><circle cx="470" cy="290" r="38" fill="#ff8fbd"/><circle cx="470" cy="290" r="24" fill="#fff" opacity=".6"/><circle cx="470" cy="290" r="11" fill="#b69cff"/></g>
+      <g fill="#ffc531"><path d="m300 60 9 19 21 3-15 14 4 21-19-10-19 10 4-21-15-14 21-3z"/></g>
+    </svg>
+    <div class="role">UI/UX &amp; Product Designer · Founder</div>
+    <h2>Ruqia<span class="last">Enayat</span></h2>
+    <p>Drive a pink G-Wagon across an endless candy world. Bowling, a jump ramp, balloons and five hidden stars.</p>
+    <span class="go">Enter Ruqia’s world →</span>
+  </a>
+
+  <a class="panel parsa" href="parsa-esmaeili/">
+    <svg class="art" viewBox="0 0 600 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="#0d1d44"><rect x="20" y="230" width="90" height="470"/><rect x="120" y="150" width="70" height="550"/><rect x="420" y="190" width="80" height="510"/><rect x="510" y="270" width="80" height="430"/></g>
+      <g fill="#4f9bff" opacity=".7"><rect x="36" y="260" width="14" height="8"/><rect x="66" y="290" width="14" height="8"/><rect x="36" y="340" width="14" height="8"/><rect x="136" y="180" width="12" height="8"/><rect x="160" y="230" width="12" height="8"/><rect x="136" y="300" width="12" height="8"/><rect x="440" y="220" width="14" height="8"/><rect x="470" y="270" width="14" height="8"/><rect x="530" y="300" width="14" height="8"/><rect x="556" y="360" width="14" height="8"/></g>
+      <g fill="none" stroke="#4fe3ff" stroke-width="3" opacity=".8"><rect x="120" y="150" width="70" height="4"/><rect x="420" y="190" width="80" height="4"/></g>
+      <g stroke="#8fc6ff" stroke-width="2" opacity=".35"><path d="M240 40l-8 26M330 90l-8 26M380 30l-8 26M270 160l-8 26M520 80l-8 26M60 110l-8 26"/></g>
+    </svg>
+    <div class="role">AI &amp; Automation Engineer · Founder</div>
+    <h2>Parsa<span class="last">Esmaeili</span></h2>
+    <p>Drive a blue supercar through a neon city that turns from night to day. Drift zone, light trails and five hidden stars.</p>
+    <span class="go">Enter Parsa’s city →</span>
+  </a>
+</main>
+
+<footer>
+  <span>Each world has a portal gate to the other.</span>
+  <a href="https://tick.company">tick.company</a>
+</footer>
+</body>
+</html>

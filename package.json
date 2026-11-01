@@ -1,0 +1,30 @@
+{
+  "name": "tick-founders",
+  "version": "1.0.0",
+  "description": "Drivable 3D portfolio websites for the founders of TICK Group, Ruqia Enayat and Parsa Esmaeili.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npx --yes serve@14 -l 8080 .",
+    "check": "node scripts/check.mjs"
+  },
+  "keywords": [
+    "portfolio",
+    "threejs",
+    "webgl",
+    "3d",
+    "web-audio",
+    "creative-coding",
+    "tick-group"
+  ],
+  "author": "Ruqia Enayat and Parsa Esmaeili (TICK Group)",
+  "license": "MIT",
+  "homepage": "https://tick.company/founders/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iamRuqia/tick-founders.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
