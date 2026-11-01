@@ -10,6 +10,7 @@ Drivable 3D portfolio websites for **Ruqia Enayat** and **Parsa Esmaeili**, the 
 Instead of scrolling a CV, you take a car out for a spin and drive into each part of our story.
 
 [![Live site](https://img.shields.io/badge/live-tick.company%2Ffounders-16b35e?style=for-the-badge)](https://tick.company/founders/)
+[![GitHub Pages](https://img.shields.io/badge/mirror-GitHub_Pages-222222?style=for-the-badge&logo=github)](https://iamruqia.github.io/tick-founders/)
 [![Three.js](https://img.shields.io/badge/three.js-r128-000000?style=for-the-badge&logo=three.js&logoColor=white)](https://threejs.org)
 [![No build step](https://img.shields.io/badge/build_step-none-ff6fa8?style=for-the-badge)](#run-it-locally)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2f7bff?style=for-the-badge)](LICENSE)
@@ -201,10 +202,10 @@ Prefer Python? `python3 -m http.server 8080` from the project folder works just 
 
 ## 🌍 Deploy
 
-The live version runs at **[tick.company/founders](https://tick.company/founders/)**. Because the project is just static files, it can be hosted almost anywhere:
+The live version runs at **[tick.company/founders](https://tick.company/founders/)**, with a mirror on GitHub Pages at **[iamruqia.github.io/tick-founders](https://iamruqia.github.io/tick-founders/)** that updates automatically on every push to `main`. Because the project is just static files, it can be hosted almost anywhere:
 
 - **Any web host (cPanel, DirectAdmin, FTP):** upload the repo's contents into a `founders` folder inside `public_html`.
-- **GitHub Pages:** in the repo's **Settings → Pages**, choose *Deploy from a branch*, select `main` and `/ (root)`, and save.
+- **GitHub Pages:** in the repo's **Settings → Pages**, choose *Deploy from a branch*, select `main` and `/ (root)`, and save. (The `.nojekyll` file tells Pages to serve the files exactly as they are.)
 - **Netlify, Vercel or Cloudflare Pages:** import the repo, leave the build command empty and set the output folder to `/`.
 
 All links between the pages are relative, so the sites work the same at the root of a domain or inside any sub-folder.
